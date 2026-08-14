@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Ethos",
+  "description": "Tactile luxury apparel & fabric lab with home swatch testing and bespoke garments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
